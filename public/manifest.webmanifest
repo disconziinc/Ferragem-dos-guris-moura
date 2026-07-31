@@ -1,0 +1,16 @@
+{
+  "name": "Ferragem Dos Guris Moura",
+  "short_name": "Ferragem Guris",
+  "description": "Ferragem completa na Cidade Baixa, Porto Alegre: ferramentas, ferragens, elétrica, hidráulica, tintas e materiais para construção.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1f2a63",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "48x48",
+      "type": "image/x-icon"
+    }
+  ]
+}
