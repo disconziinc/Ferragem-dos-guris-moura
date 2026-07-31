@@ -1,15 +1,15 @@
-import logo from "@/assets/logo.jpg.asset.json";
-import p1 from "@/assets/p1.jpg.asset.json";
-import p2 from "@/assets/p2.jpg.asset.json";
-import p3 from "@/assets/p3.jpg.asset.json";
-import p4 from "@/assets/p4.jpg.asset.json";
+import logo from "@/assets/logo.jpg";
+import p1 from "@/assets/p1.jpg";
+import p2 from "@/assets/p2.jpg";
+import p3 from "@/assets/p3.jpg";
+import p4 from "@/assets/p4.jpg";
 
 export const images = {
-  logo: logo.url,
-  interior: p1.url,
-  tools: p2.url,
-  aisle: p3.url,
-  shelves: p4.url,
+  logo,
+  interior: p1,
+  tools: p2,
+  aisle: p3,
+  shelves: p4,
 };
 
 export const storePhotos: string[] = [
